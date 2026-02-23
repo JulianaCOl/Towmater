@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tow Mater</title>
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Tow Mater</h1>
+
+  <div class="painel">
+
+    <!-- Direção -->
+    <div class="grupo-direcao">
+      <button class="btn-direction" onclick="fetch('/frente')">▲</button>
+
+      <div class="linha-direcao">
+        <button class="btn-direction" onclick="fetch('/esquerda')">◄</button>
+        <button class="btn-direction" onclick="fetch('/parar')">■</button>
+        <button class="btn-direction" onclick="fetch('/direita')">►</button>
+      </div>
+
+      <button class="btn-direction" onclick="fetch('/tras')">▼</button>
+    </div>
+
+    <!-- Ataques -->
+    <div class="grupo-ataque">
+      <button class="btn-ataque" onclick="fetch('/af1')">ATAQUE FRONTAL 1</button>
+      <button class="btn-ataque" onclick="fetch('/af2')">ATAQUE FRONTAL 2</button>
+      <button class="btn-ataque" onclick="fetch('/at1')">ATAQUE TRASEIRO 1</button>
+      <button class="btn-ataque" onclick="fetch('/at2')">ATAQUE TRASEIRO 2</button>
+      <button class="btn-ataque" onclick="fetch('/teto')">ATAQUE TETO</button>
+      <button class="btn-ataque" onclick="fetch('/combo')">COMBO FRENTE + TRÁS</button>
+    </div>
+
+  </div>
+
+</body>
+</html>
